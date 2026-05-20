@@ -1,4 +1,7 @@
-# Privacy Policy — Sage, Wick & Charms Marketing App
+# Sage, Wick & Charms — Privacy Policy
+
+*Company: Sage, Wick & Charms (also known as SageWickandCharms)*
+*Application: Sage, Wick & Charms Marketing App*
 
 Last updated: 2026-05-20
 
